@@ -19,11 +19,6 @@ from extract_utils.main import (
 
 namespace_imports = [
     'device/xiaomi/sm6225-common',
-    'hardware/qcom/display',
-    'hardware/qcom/display/gralloc',
-    'hardware/qcom/display/libdebug',
-    'hardware/qcom/display/sde-drm',
-    'hardware/qcom/media/mm-core',
     'hardware/xiaomi',
     'vendor/qcom/common/vendor/display',
     'vendor/qcom/common/vendor/display/4.19',
