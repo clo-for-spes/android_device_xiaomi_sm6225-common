@@ -280,6 +280,9 @@ PRODUCT_PACKAGES += \
 
 TARGET_HEALTH_CHARGING_CONTROL_SUPPORTS_BYPASS := false
 
+# Android 17 legacy ION allocator for Bengal.
+$(call soong_config_set_bool,libion,legacy_impl,true)
+
 # LMK
 PRODUCT_SYSTEM_PROPERTIES += \
     ro.lmk.critical_upgrade=true \
