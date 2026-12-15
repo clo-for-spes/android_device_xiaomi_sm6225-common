@@ -35,3 +35,11 @@ BOARD_VENDOR_SEPOLICY_DIRS += \
     device/xiaomi/sm6225-common/sepolicy/vendor/xiaomi/power \
     device/xiaomi/sm6225-common/sepolicy/vendor/xiaomi/power_supply \
     device/xiaomi/sm6225-common/sepolicy/vendor/xiaomi/usb
+
+# Both QTI trees label the same Bengal nodes. Keep the full BSP policy
+# and add only the extra Penguin rules for this platform.
+TARGET_EXCLUDE_QCOM_SEPOLICY := true
+include device/qcom/sepolicy_vndr/SEPolicy.mk
+include device/qcom/common/sepolicy/SEPolicy.mk
+BOARD_VENDOR_SEPOLICY_DIRS := $(filter-out device/qcom/common/sepolicy/qva/vendor/bengal,$(BOARD_VENDOR_SEPOLICY_DIRS))
+BOARD_VENDOR_SEPOLICY_DIRS += device/xiaomi/sm6225-common/sepolicy/vendor/bengal
