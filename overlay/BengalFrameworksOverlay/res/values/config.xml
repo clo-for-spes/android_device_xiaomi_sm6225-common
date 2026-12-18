@@ -17,6 +17,8 @@
 <!-- These resources are around just to allow their values to be customized
      for different hardware and product builds.  Do not translate. -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Fingerprint is supplied by the Xiaomi AIDL HAL, not the inherited HIDL sensor. -->
+    <string-array name="config_biometric_sensors" translatable="false" />
 
     <!-- Array of ambient lux threshold values. This is used for determining hysteresis constraint
          values by calculating the index to use for lookup and then setting the constraint value
