@@ -510,3 +510,6 @@ PRODUCT_VENDOR_PROPERTIES += \
 
 PRODUCT_VENDOR_PROPERTIES += \
     ro.telephony.iwlan_operation_mode=legacy
+
+# The Bengal GNSS stack supplies HIDL; use its compatible location client.
+PRODUCT_PACKAGES += SpesQualcommLocation
