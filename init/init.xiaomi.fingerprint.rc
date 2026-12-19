@@ -19,7 +19,7 @@ on init
 on post-fs-data
     mkdir /data/vendor/fpc 0770 system system
     mkdir /data/vendor/goodix 0770 system system
-    mkdir /data/vendor/silead 0777 system system
+    mkdir /data/vendor/silead 0770 system system
     mkdir /data/vendor/focaltech 0770 system system
 
 on boot
