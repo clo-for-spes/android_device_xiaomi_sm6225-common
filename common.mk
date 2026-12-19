@@ -187,7 +187,7 @@ PRODUCT_PACKAGES += \
     android.frameworks.displayservice@1.0.vendor
 
 PRODUCT_VENDOR_PROPERTIES += \
-    debug.sf.enable_gl_backpressure=0 \
+    debug.sf.enable_gl_backpressure=1 \
     debug.sf.layer_caching_active_layer_timeout_ms=1000 \
     debug.hwui.skia_atrace_enabled=false \
     ro.vendor.display.sensortype=2 \
@@ -454,7 +454,7 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.sensor.stepdetector.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.sensor.stepdetector.xml
 
 PRODUCT_VENDOR_PROPERTIES += \
-    persist.vendor.sensors.debug.ssc_qmi_debug=true \
+    persist.vendor.sensors.debug.ssc_qmi_debug=false \
     persist.vendor.sensors.enable.bypass_worker=true \
     persist.vendor.sensors.enable.rt_task=false \
     persist.vendor.sensors.hal_trigger_ssr=false \

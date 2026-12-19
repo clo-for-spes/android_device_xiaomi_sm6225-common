@@ -27,8 +27,7 @@ on property:sys.boot_completed=1
     swapon_all /vendor/etc/fstab.zram
 
 on property:vendor.post_boot.parsed=1
-    # Disable native stats collection service
-    stop statsd
+    # Android 17 framework and codec clients require statsd after boot.
 
     # Setup runtime cpusets
     write /dev/cpuset/foreground/cpus 0-2,4-7
